@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "id": "cand_001",
+      "display_name": "Aarav Sharma",
+      "enabled": true,
+      "resume_dir": "data/candidates/cand_001/",
+      "naukri": {
+        "username": "aarav.sharma.example@mailinator.com",
+        "password_env": "CAND_001_PWD"
+      },
+      "preferences": {
+        "target_roles": [
+          "Python Developer",
+          "Backend Engineer"
+        ],
+        "locations": [
+          "Bengaluru",
+          "Remote"
+        ],
+        "max_experience_years": 1,
+        "min_match_score": 40
+      }
+    },
+    {
+      "id": "cand_002",
+      "display_name": "Priya Nair",
+      "enabled": true,
+      "resume_dir": "data/candidates/cand_002/",
+      "naukri": {
+        "username": "priya.nair.example@mailinator.com",
+        "password": "demo-only-plaintext-fallback-warning",
+        "password_env": "CAND_002_PWD"
+      },
+      "preferences": {
+        "target_roles": [
+          "Data Analyst",
+          "Business Intelligence Analyst"
+        ],
+        "locations": [
+          "Hyderabad",
+          "Bengaluru"
+        ],
+        "max_experience_years": 2,
+        "min_match_score": 40
+      }
+    },
+    {
+      "id": "cand_003",
+      "display_name": "Rohan Verma (Disabled Example)",
+      "enabled": false,
+      "resume_dir": "data/candidates/cand_003/",
+      "naukri": {
+        "username": "rohan.verma.example@mailinator.com",
+        "password_env": "CAND_003_PWD"
+      },
+      "preferences": {
+        "target_roles": [
+          "QA Engineer"
+        ],
+        "locations": [
+          "Pune"
+        ],
+        "max_experience_years": 1,
+        "min_match_score": 40
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Naukri Login Fixture</title></head>
+<body>
+  <main>
+    <h1>Candidate Login</h1>
+    <form method="post" action="/nlogin/login">
+      <label for="usernameField">Email ID / Username</label>
+      <input id="usernameField" name="username" type="text" placeholder="Enter your active Email ID" required />
+      <label for="passwordField">Password</label>
+      <input id="passwordField" name="password" type="password" placeholder="Enter your password" required />
+      <button type="submit" data-testid="login-submit" class="loginButton">Login</button>
+    </form>
+  </main>
+</body>
+</html>

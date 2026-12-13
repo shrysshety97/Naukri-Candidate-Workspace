@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Security Verification Fixture</title></head>
+<body>
+  <main>
+    <div data-testid="captcha-challenge" class="captcha-container">
+      <h2>Security Check</h2>
+      <p>Please verify you are human by completing the CAPTCHA or OTP verification below.</p>
+      <form id="otp-form" method="post" action="/challenge/complete">
+        <input type="text" name="otp_code" placeholder="Enter OTP" />
+        <button type="submit">Verify</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>
